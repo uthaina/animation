@@ -1,0 +1,104 @@
+body {
+    background-color: beige;
+}
+
+h2 {
+    color: darkblue;
+    padding: 10px;
+    text-align: center;
+}
+
+h2::before {
+    content: "|";
+    animation-name: caracter;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+
+.cricle {
+    background-color: violet;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    animation-name: round;
+    animation-duration: 3s;
+    animation-iteration-count: 1;
+    animation-iteration-count: infinite;
+    animation-fill-mode: both;
+    animation-timing-function: ease-in-out;
+    animation-direction: alternate-reverse;
+
+}
+
+@keyframes round {
+    0% {
+        background-color: rgb(202, 202, 64);
+    }
+
+    25% {
+        background-color: aqua;
+        transform: translate(1000px)rotate(45deg);
+    }
+
+    50% {
+        background-color: rgb(163, 107, 38);
+        transform: translate(100px, 700px)rotate(90deg);
+    }
+
+    75% {
+        background-color: rgb(21, 73, 56);
+        transform: translate(0px, 700px)rotate(135deg);
+    }
+
+    100% {
+        background-color: rgb(74, 43, 146);
+        transform: translate(0px, 0px)rotate(180deg);
+    }
+}
+
+@keyframes caracter {
+    0% {
+        content: "bu|";
+    }
+
+    10% {
+        content: "buth|";
+    }
+
+    20% {
+        content: "buthai|";
+    }
+
+    30% {
+        content: "buthaina |";
+    }
+
+    40% {
+        content: "buthaina wa|";
+    }
+
+    50% {
+        content: "buthaina walee|";
+    }
+
+    60% {
+        content: "buthaina waleed |";
+    }
+
+    70% {
+        content: "buthaina waleed ha|";
+    }
+
+    80% {
+        content: "buthaina waleed hass|";
+    }
+
+    90% {
+        content: "buthaina waleed hassan|";
+    }
+
+    100% {
+        content: 'buthaina waleed hassan  |';
+    }
+
+}
